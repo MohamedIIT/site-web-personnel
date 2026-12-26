@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Accueil - Mohamed Toumi</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+    <!-- En-tête du site -->
+    <header>
+        <h1>Site personnel de Mohamed Toumi</h1>
+        <p>Étudiant en 1ère année Génie Informatique à l'IIT</p>
+    </header>
+
+    <!-- Menu de navigation -->
+    <nav>
+        <ul>
+            <li><a href="index.html" class="actif">Accueil</a></li>
+            <li><a href="pages/parcours.html">Parcours</a></li>
+            <li><a href="pages/competences.html">Compétences</a></li>
+            <li><a href="pages/stages.html">Stages</a></li>
+            <li><a href="pages/evenements.html">Événements</a></li>
+            <li><a href="pages/matieres.html">Matières</a></li>
+            <li><a href="pages/passions.html">Passions</a></li>
+            <li><a href="pages/quiz.html">Quiz</a></li>
+            <li><a href="pages/contact.html">Contact</a></li>
+            <li><a href="pages/temoignage.html">Témoignage</a></li>
+        </ul>
+    </nav>
+
+    <!-- Contenu de la page -->
+    <div id="contenu">
+        <section id="biographie">
+            <h2>Qui suis-je ?</h2>
+            <img src="images/photo.png" alt="Ma photo" title="Ma photo" class="photo" />
+            <p>
+                Bonjour et bienvenue sur mon site ! Je m'appelle <strong>Mohamed Toumi</strong>,
+                j'ai 22 ans et j'habite à Sfax.
+            </p>
+            <p>
+                Je suis en <strong>1ère année Génie Informatique</strong> à
+                l'<a href="http://www.iit.tn/" target="_blank">IIT</a>.
+                J'ai choisi l'informatique parce que j'aime comprendre
+                comment fonctionnent les sites et les applications, et créer des choses utiles avec du code.
+            </p>
+            <p>
+                Plus tard, je voudrais devenir ingénieur en informatique et participer
+                au développement de sites web et d'applications.
+            </p>
+            <h3>Sur ce site</h3>
+            <ul>
+                <li>Mes études : <a href="pages/parcours.html">mon parcours</a> et <a href="pages/matieres.html">mes matières</a></li>
+                <li>Mon travail : <a href="pages/competences.html">mes compétences</a> et <a href="pages/stages.html">mes stages</a></li>
+                <li>Pour jouer : <a href="pages/quiz.html">un quiz de 10 questions</a> sur le web</li>
+            </ul>
+        </section>
+
+        <aside>
+            <h3>Me suivre</h3>
+            <p>
+                <a href="https://www.linkedin.com/in/mohamed-toumi-6734a024b" target="_blank"><img src="images/linkedin.png" alt="LinkedIn" title="LinkedIn" /></a>
+                <a href="https://github.com/MohamedIIT" target="_blank"><img src="images/github.png" alt="GitHub" title="GitHub" /></a>
+            </p>
+            <h3>Couleur de fond</h3>
+            <p>
+                <input type="button" value="Gris" onclick="changerFond('#eef1f5');" />
+                <input type="button" value="Bleu" onclick="changerFond('#cfe2f7');" />
+                <input type="button" value="Beige" onclick="changerFond('#f5ecd7');" />
+            </p>
+        </aside>
+
+        <section id="video" class="suite">
+            <h2>Ma vidéo de présentation</h2>
+            <!-- Mettre la vidéo dans le dossier videos avec le nom presentation.mp4 -->
+            <video src="videos/presentation.mp4" poster="images/video.png" controls="controls">
+            </video>
+        </section>
+    </div>
+
+    <!-- Pied de page -->
+    <footer>
+        <p>Mohamed Toumi - 1ère année GI - IIT - 2026/2027</p>
+        <p><a href="pages/contact.html">Me contacter</a></p>
+    </footer>
+    <script type="text/javascript" src="js/accueil.js"></script>
+</body>
+</html>
