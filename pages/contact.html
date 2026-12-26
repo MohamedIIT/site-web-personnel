@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Me contacter - Mohamed Toumi</title>
+    <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+    <!-- En-tête du site -->
+    <header>
+        <h1>Me contacter</h1>
+        <p>Site personnel de Mohamed Toumi</p>
+    </header>
+
+    <!-- Menu de navigation -->
+    <nav>
+        <ul>
+            <li><a href="../index.html">Accueil</a></li>
+            <li><a href="parcours.html">Parcours</a></li>
+            <li><a href="competences.html">Compétences</a></li>
+            <li><a href="stages.html">Stages</a></li>
+            <li><a href="evenements.html">Événements</a></li>
+            <li><a href="matieres.html">Matières</a></li>
+            <li><a href="passions.html">Passions</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="contact.html" class="actif">Contact</a></li>
+            <li><a href="temoignage.html">Témoignage</a></li>
+        </ul>
+    </nav>
+
+    <!-- Contenu de la page -->
+    <div id="contenu">
+        <section>
+            <h2>Envoyez-moi un message</h2>
+            <form name="formContact" action="mailto:medtoumi263@gmail.com?subject=Message%20du%20site" method="post" enctype="text/plain" onsubmit="return verifierContact();">
+                <fieldset>
+                    <legend>Vos coordonnées</legend>
+                    <p>
+                        <label for="nom">Votre nom :</label><br />
+                        <input type="text" name="nom" id="nom" placeholder="Ex : Ben Salah" required />
+                    </p>
+                    <p>
+                        <label for="email">Votre e-mail :</label><br />
+                        <input type="email" name="email" id="email" placeholder="Ex : nom@mail.com" required />
+                    </p>
+                    <p>
+                        <label for="tel">Votre téléphone (8 chiffres, facultatif) :</label><br />
+                        <input type="tel" name="tel" id="tel" pattern="[0-9]{8}" title="8 chiffres sans espace" />
+                    </p>
+                </fieldset>
+                <fieldset>
+                    <legend>Votre message</legend>
+                    <p>
+                        <label for="sujet">Sujet :</label><br />
+                        <select name="sujet" id="sujet">
+                            <option value="question">Question</option>
+                            <option value="stage">Proposition de stage</option>
+                            <option value="autre">Autre</option>
+                        </select>
+                    </p>
+                    <p>
+                        <label for="message">Message :</label><br />
+                        <textarea name="message" id="message" rows="6" cols="40" required></textarea>
+                    </p>
+                </fieldset>
+                <p>
+                    <input type="submit" value="Envoyer" />
+                    <input type="reset" value="Effacer" />
+                </p>
+            </form>
+            <p>
+                Vous pouvez aussi m'écrire directement :
+                <a href="mailto:medtoumi263@gmail.com">medtoumi263@gmail.com</a>
+            </p>
+        </section>
+    </div>
+
+    <!-- Pied de page -->
+    <footer>
+        <p>Mohamed Toumi - 1ère année GI - IIT - 2026/2027</p>
+        <p><a href="contact.html">Me contacter</a></p>
+    </footer>
+    <script type="text/javascript" src="../js/contact.js"></script>
+</body>
+</html>
