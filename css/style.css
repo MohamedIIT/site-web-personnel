@@ -1,0 +1,310 @@
+/* Feuille de style commune à toutes les pages */
+
+/* ----- Page ----- */
+* {
+    margin: 0px;
+}
+
+body {
+    font-family: verdana, arial, sans-serif;
+    font-size: 15px;
+    line-height: 160%;
+    color: #222222;
+    background-color: #eef1f5;
+}
+
+/* ----- En-tête ----- */
+header {
+    background-image: linear-gradient(to right, #14365f, #2a5d9c);
+    color: white;
+    text-align: center;
+    padding: 30px 10px;
+}
+
+header h1 {
+    font-size: 1.9em;
+    line-height: 130%;
+}
+
+/* ----- Menu ----- */
+nav {
+    background-color: #0d2542;
+}
+
+nav ul {
+    list-style-type: none;
+    max-width: 1100px;
+    margin: auto;
+    padding: 0px;
+    overflow: hidden; /* le bloc entoure les éléments flottants */
+}
+
+nav li {
+    float: left;
+    width: 10%;
+    text-align: center;
+}
+
+nav a {
+    display: block;
+    padding: 12px 0px;
+    color: white;
+    font-size: 0.85em;
+    text-decoration: none;
+}
+
+nav a:hover, nav .actif {
+    background-color: #d9a520;
+    color: #0d2542;
+}
+
+/* ----- Contenu ----- */
+#contenu {
+    width: 90%;
+    max-width: 1000px;
+    margin: 20px auto;
+    overflow: hidden;
+}
+
+section, aside {
+    background-color: white;
+    border: 1px solid #ccd5e0;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+h2 {
+    color: #14365f;
+    font-size: 1.4em;
+    border-bottom: 2px solid #d9a520;
+    padding-bottom: 6px;
+    margin-bottom: 14px;
+}
+
+h3 {
+    color: #2a5d9c;
+    font-size: 1.1em;
+    margin-bottom: 8px;
+}
+
+p, ul, ol, table {
+    margin-bottom: 12px;
+}
+
+#contenu a {
+    color: #1f5fae;
+}
+
+#contenu a:hover {
+    color: #a33b00;
+    text-decoration: none;
+}
+
+article {
+    border-left: 4px solid #d9a520;
+    padding-left: 15px;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+/* ----- Page d'accueil : deux colonnes ----- */
+#biographie {
+    float: left;
+    width: 64%;
+}
+
+aside {
+    float: right;
+    width: 25%;
+    text-align: center;
+}
+
+/* ----- Images ----- */
+.photo {
+    float: right;
+    width: 150px;
+    margin: 0px 0px 10px 15px;
+    border-radius: 30px 0px;
+}
+
+.flottante {
+    float: left;
+    width: 200px;
+    margin: 0px 15px 10px 0px;
+    border-radius: 8px;
+}
+
+/* listes placées à côté d'une image flottante */
+article ul {
+    list-style-position: inside;
+}
+
+.logo {
+    float: right;
+    max-width: 130px;
+    margin: 0px 0px 10px 15px;
+}
+
+figure {
+    float: left;
+    width: 46%;
+    margin: 0px 2% 12px 2%;
+    text-align: center;
+}
+
+figure img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+figcaption {
+    font-style: italic;
+}
+
+.suite {
+    clear: both; /* le texte passe sous les images flottantes */
+}
+
+/* ----- Vidéo ----- */
+#video {
+    text-align: center;
+}
+
+video {
+    width: 100%;
+    max-width: 640px;
+    border-radius: 8px;
+}
+
+/* ----- Tableaux ----- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+caption {
+    font-style: italic;
+    padding-bottom: 6px;
+}
+
+th, td {
+    border: 1px solid #b5c2d1;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #14365f;
+    color: white;
+}
+
+/* ----- Formulaires ----- */
+fieldset {
+    border: 1px solid #b5c2d1;
+    border-radius: 8px;
+    padding: 12px;
+    margin-bottom: 15px;
+}
+
+legend {
+    color: #14365f;
+    font-weight: bold;
+    padding: 0px 6px;
+}
+
+input[type="text"], input[type="email"], input[type="tel"], select, textarea {
+    width: 90%;
+    max-width: 400px;
+    padding: 8px;
+    border: 1px solid #8fa1b5;
+    border-radius: 4px;
+    font-family: verdana, arial, sans-serif;
+}
+
+input:focus, textarea:focus, select:focus {
+    background-color: #fff8e3;
+}
+
+input[type="button"], input[type="submit"], input[type="reset"] {
+    background-color: #14365f;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 9px 14px;
+    margin-bottom: 6px;
+    cursor: pointer;
+}
+
+input[type="button"]:hover, input[type="submit"]:hover, input[type="reset"]:hover {
+    background-color: #2a5d9c;
+}
+
+/* ----- Résultat du quiz ----- */
+#resultat {
+    display: none; /* affiché par quiz.js après la validation */
+}
+
+.note {
+    font-size: 1.4em;
+    font-weight: bold;
+}
+
+.juste {
+    color: #1c7a35;
+}
+
+.faux {
+    color: #b3261e;
+}
+
+/* ----- Pied de page ----- */
+footer {
+    background-color: #0d2542;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+footer a {
+    color: #f0c755;
+}
+
+/* ----- Petits écrans (téléphones) ----- */
+@media only screen and (max-width: 600px) {
+    nav li {
+        width: 50%;
+    }
+
+    #biographie, aside {
+        float: none;
+        width: auto;
+    }
+
+    figure {
+        float: none;
+        width: 96%;
+    }
+
+    section {
+        padding: 12px;
+        overflow: auto; /* barre de défilement si un tableau est trop large */
+    }
+
+    th, td {
+        padding: 5px;
+        font-size: 0.8em;
+    }
+}
+
+/* ----- Écrans moyens (tablettes) ----- */
+@media only screen and (min-width: 601px) and (max-width: 1024px) {
+    nav li {
+        width: 20%;
+    }
+
+    #biographie {
+        width: 58%;
+    }
+}
